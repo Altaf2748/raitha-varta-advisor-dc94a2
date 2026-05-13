@@ -1,0 +1,12 @@
+{
+  "name": "Raitha-Varta — Farming Tips",
+  "short_name": "Raitha-Varta",
+  "description": "1-minute daily farming wisdom in English & Kannada",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f0e3",
+  "theme_color": "#1a5d2e",
+  "icons": [
+    { "src": "/favicon.ico", "sizes": "64x64", "type": "image/x-icon" }
+  ]
+}

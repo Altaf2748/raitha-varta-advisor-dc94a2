@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@500;700;800&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap');
+
+/* Raitha-Varta Design System — earthy, high-contrast, sunlight-readable */
+
+@layer base {
+  :root {
+    --background: 45 38% 96%;
+    --foreground: 140 35% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 140 35% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 140 35% 10%;
+
+    /* Deep leaf green */
+    --primary: 142 65% 22%;
+    --primary-foreground: 45 50% 97%;
+    --primary-glow: 142 60% 38%;
+
+    /* Warm soil */
+    --secondary: 28 60% 92%;
+    --secondary-foreground: 22 60% 18%;
+
+    --muted: 45 25% 90%;
+    --muted-foreground: 140 12% 35%;
+
+    /* Marigold accent */
+    --accent: 38 95% 55%;
+    --accent-foreground: 22 80% 12%;
+
+    --destructive: 8 78% 48%;
+    --destructive-foreground: 45 50% 97%;
+
+    --success: 142 65% 35%;
+    --warning: 38 95% 55%;
+    --soil: 22 55% 38%;
+    --sky: 200 75% 50%;
+
+    --border: 45 20% 85%;
+    --input: 45 20% 88%;
+    --ring: 142 65% 22%;
+
+    --radius: 1.25rem;
+
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-warm: linear-gradient(135deg, hsl(38 95% 55%), hsl(22 85% 50%));
+    --gradient-overlay: linear-gradient(180deg, transparent 0%, transparent 40%, hsl(140 50% 6% / 0.85) 100%);
+    --gradient-soil: linear-gradient(135deg, hsl(22 55% 38%), hsl(28 50% 28%));
+
+    --shadow-card: 0 10px 30px -10px hsl(140 40% 10% / 0.25);
+    --shadow-glow: 0 0 40px hsl(var(--primary-glow) / 0.4);
+    --shadow-chip: 0 4px 12px -4px hsl(140 40% 10% / 0.2);
+
+    --transition-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  .dark {
+    --background: 140 30% 6%;
+    --foreground: 45 30% 95%;
+    --card: 140 25% 10%;
+    --card-foreground: 45 30% 95%;
+    --primary: 142 60% 50%;
+    --primary-foreground: 140 35% 8%;
+    --muted: 140 15% 18%;
+    --muted-foreground: 45 15% 70%;
+    --border: 140 15% 20%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  html, body, #root { height: 100%; }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Kannada', system-ui, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+  :lang(kn), .font-kannada {
+    font-family: 'Noto Sans Kannada', 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+  .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+  .snap-y-mandatory { scroll-snap-type: y mandatory; }
+  .snap-x-mandatory { scroll-snap-type: x mandatory; }
+  .snap-start { scroll-snap-align: start; }
+  .snap-stop-always { scroll-snap-stop: always; }
+
+  .text-shadow-strong {
+    text-shadow: 0 2px 12px hsl(140 50% 4% / 0.8), 0 1px 3px hsl(140 50% 4% / 0.9);
+  }
+
+  .glass {
+    background: hsl(var(--background) / 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+}

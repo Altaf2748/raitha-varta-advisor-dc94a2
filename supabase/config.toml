@@ -1,0 +1,10 @@
+project_id = "euexkbfizumduocdcczg"
+
+[functions.diagnose-crop]
+verify_jwt = false
+
+[functions.farm-chat]
+verify_jwt = false
+
+[functions.summarize-pdf]
+verify_jwt = false

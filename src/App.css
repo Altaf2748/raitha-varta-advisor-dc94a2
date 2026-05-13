@@ -1,0 +1,5 @@
+/* Global app styles — keep minimal so the mobile shell controls layout */
+#root {
+  width: 100%;
+  min-height: 100dvh;
+}
